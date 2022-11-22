@@ -1,3 +1,13 @@
+## Splash Page
+
+---
+
+![splash_page](https://user-images.githubusercontent.com/72837943/203420546-4f36a669-0d54-4033-9bb4-820794445c80.png)
+
+
+---
+
+
 ## All Stories Page
 
 ---
