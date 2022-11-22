@@ -1,0 +1,1 @@
+<img width="826" alt="milieu_schema" src="https://user-images.githubusercontent.com/72837943/203377070-054eae0a-627b-42b7-9c3c-3246cb0881ae.png">
