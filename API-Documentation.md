@@ -8,7 +8,8 @@
 
 ## Database Schema
 
-<img width="815" alt="milieu_schema" src="https://user-images.githubusercontent.com/72837943/203400008-d5c022ee-eb57-4c25-b9eb-bc53bffc65b5.png">
+<img width="811" alt="milieu_schema" src="https://user-images.githubusercontent.com/72837943/203441812-99464f21-f2d7-4b2d-bbf4-48b5e8313442.png">
+
 
 
 
